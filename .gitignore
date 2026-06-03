@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights / checkpoints (too large for git — host on HuggingFace)
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+wandb/
+
+# Secrets
+.env
+*.key
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
